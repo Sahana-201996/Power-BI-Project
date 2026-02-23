@@ -1,0 +1,1 @@
+Experienced in creating interactive dashboards and reports to analyze sales performance, revenue trends, delivery timelines, and customer behavior. Skilled in data modeling, DAX basics, and visual storytelling to transform complex datasets into clear, actionable business insights that support data-driven decision-making.
